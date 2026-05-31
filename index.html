@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index.html</title>
+    <style>
+        body { font-family: monospace; font-size: 14px; padding: 24px; max-width: 900px; margin: 0 auto; }
+        body.markdown-export-has-watermark { padding-bottom: 96px; }
+        pre { white-space: pre-wrap; word-break: break-word; }
+        .markdown-export-watermark {
+            position: fixed;
+            inset: 0;
+            z-index: 2147483647;
+            background-image: var(--markdown-export-watermark-image);
+            background-repeat: repeat;
+            background-size: 280px 180px;
+            opacity: 1;
+            pointer-events: none;
+            user-select: none;
+            -webkit-user-select: none;
+            mix-blend-mode: multiply;
+        }
+    </style>
+</head>
+<body>
+    <h2>index.html</h2>
+    <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Carshield_Checkin.html.txt&lt;/title&gt;
+    &lt;style&gt;
+        body { font-family: monospace; font-size: 14px; padding: 24px; max-width: 900px; margin: 0 auto; }
+        body.markdown-export-has-watermark { padding-bottom: 96px; }
+        pre { white-space: pre-wrap; word-break: break-word; }
+        .markdown-export-watermark {
+            position: fixed;
+            inset: 0;
+            z-index: 2147483647;
+            background-image: var(--markdown-export-watermark-image);
+            background-repeat: repeat;
+            background-size: 280px 180px;
+            opacity: 1;
+            pointer-events: none;
+            user-select: none;
+            -webkit-user-select: none;
+            mix-blend-mode: multiply;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h2&gt;Carshield_Checkin.html.txt&lt;/h2&gt;
+    &lt;pre&gt;&amp;lt;!DOCTYPE html&amp;gt;
+&amp;lt;html lang="en"&amp;gt;
+&amp;lt;head&amp;gt;
+&amp;lt;meta charset="UTF-8"&amp;gt;
+&amp;lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&amp;gt;
+&amp;lt;title&amp;gt;CarShield Soccer — ID Session Check-In&amp;lt;/title&amp;gt;
+&amp;lt;link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&amp;amp;family=Barlow:wght@300;400;500;600&amp;amp;display=swap" rel="stylesheet"&amp;gt;
+&amp;lt;style&amp;gt;
+  :root {
+    --navy: #0D1B2A;
+    --blue: #1B4F8A;
+    --sky: #2E86C1;
+    --accent: #F4A124;
+    --accent-dark: #C47E0A;
+    --green: #1A7A4A;
+    --light: #F4F7FB;
+    --mid: #E2EAF4;
+    --text: #1a2a3a;
+    --muted: #6B7F96;
+    --white: #ffffff;
+    --success: #1A7A4A;
+    --error: #C0392B;
+    --radius: 12px;
+    --shadow: 0 4px 24px rgba(13,27,42,0.13);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    background: var(--navy);
+    min-height: 100vh;
+    color: var(--text);
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  /* Field grass texture background */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background:
+      repeating-linear-gradient(
+        180deg,
+        rgba(255,255,255,0.015) 0px,
+        rgba(255,255,255,0.015) 40px,
+        transparent 40px,
+        transparent 80px
+      ),
+      linear-gradient(160deg, #0D1B2A 0%, #1B3050 50%, #0A1520 100%);
+    z-index: 0;
+  }
+
+  .page-wrapper {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px 48px;
+  }
+
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 28px;
+    width: 100%;
+    max-width: 560px;
+  }
+
+  .logo-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .logo-icon {
+    width: 52px;
+    height: 52px;
+    background: var(--accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    flex-shrink: 0;
+    box-shadow: 0 0 0 4px rgba(244,161,36,0.2);
+  }
+
+  .logo-text h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: 2em;
+    color: var(--white);
+    letter-spacing: 0.04em;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  .logo-text p {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.9em;
+    color: var(--accent);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .session-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 30px;
+    padding: 6px 16px;
+    color: rgba(255,255,255,0.75);
+    font-size: 0.82em;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+  }
+
+  .session-badge span { color: var(--accent); font-weight: 700; }
+
+  /* Card */
+  .card {
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow), 0 0 0 1px rgba(255,255,255,0.05);
+    width: 100%;
+    max-width: 560px;
+    overflow: hidden;
+  }
+
+  .card-header {
+    background: linear-gradient(135deg, var(--blue) 0%, var(--sky) 100%);
+    padding: 20px 28px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card-header::after {
+    content: '⚽';
+    position: absolute;
+    right: -10px;
+    top: -10px;
+    font-size: 70px;
+    opacity: 0.1;
+    transform: rotate(20deg);
+  }
+
+  .card-header h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.4em;
+    font-weight: 700;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .card-header p {
+    color: rgba(255,255,255,0.75);
+    font-size: 0.83em;
+    margin-top: 3px;
+  }
+
+  .form-body { padding: 28px; }
+
+  /* Section labels */
+  .section-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.78em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--sky);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--mid);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .section-wrap { margin-bottom: 24px; }
+
+  /* Form fields */
+  .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .field-row.full { grid-template-columns: 1fr; }
+  .field-row.triple { grid-template-columns: 1fr 1fr 1fr; }
+
+  .field { display: flex; flex-direction: column; gap: 5px; }
+
+  label {
+    font-size: 0.78em;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  label .req { color: var(--accent-dark); margin-left: 2px; }
+
+  input, select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid var(--mid);
+    border-radius: 8px;
+    font-family: 'Barlow', sans-serif;
+    font-size: 0.95em;
+    color: var(--text);
+    background: var(--light);
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    -webkit-appearance: none;
+    appearance: none;
+    outline: none;
+  }
+
+  input:focus, select:focus {
+    border-color: var(--sky);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(46,134,193,0.12);
+  }
+
+  input.error, select.error { border-color: var(--error); }
+
+  .field-error {
+    font-size: 0.75em;
+    color: var(--error);
+    display: none;
+    margin-top: 1px;
+  }
+
+  .field-error.visible { display: block; }
+
+  /* Select arrow */
+  .select-wrap { position: relative; }
+  .select-wrap::after {
+    content: '▾';
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: var(--muted);
+    font-size: 0.9em;
+  }
+
+  select { padding-right: 32px; cursor: pointer; }
+
+  /* Readonly date field */
+  input[readonly] {
+    background: #EDF4FB;
+    color: var(--blue);
+    font-weight: 600;
+    cursor: default;
+  }
+
+  /* Divider */
+  .divider {
+    border: none;
+    border-top: 1.5px solid var(--mid);
+    margin: 24px 0;
+  }
+
+  /* Submit button */
+  .btn-submit {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, var(--accent) 0%, #E8920A 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.15em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.15s, box-shadow 0.2s;
+    box-shadow: 0 4px 16px rgba(244,161,36,0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .btn-submit:hover { opacity: 0.93; transform: translateY(-1px); box-shadow: 0 6px 20px rgba(244,161,36,0.4); }
+  .btn-submit:active { transform: translateY(0); }
+  .btn-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+  .spinner {
+    width: 18px; height: 18px;
+    border: 2px solid rgba(255,255,255,0.4);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+    display: none;
+  }
+
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* Success screen */
+  .success-screen {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 48px 28px;
+  }
+
+  .success-icon {
+    width: 72px; height: 72px;
+    background: linear-gradient(135deg, var(--green), #2ECC71);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 0 8px rgba(26,122,74,0.1);
+    animation: pop 0.4s cubic-bezier(0.34,1.56,0.64,1);
+  }
+
+  @keyframes pop {
+    from { transform: scale(0); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+
+  .success-screen h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.8em;
+    font-weight: 800;
+    color: var(--navy);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 8px;
+  }
+
+  .success-screen p { color: var(--muted); font-size: 0.95em; line-height: 1.6; }
+  .success-name { font-weight: 700; color: var(--blue); }
+
+  .btn-another {
+    margin-top: 24px;
+    padding: 11px 28px;
+    background: var(--mid);
+    border: none;
+    border-radius: 8px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--blue);
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .btn-another:hover { background: #CDD8EA; }
+
+  /* Error banner */
+  .error-banner {
+    display: none;
+    background: #FDECEA;
+    border: 1px solid #E8B4B0;
+    border-radius: 8px;
+    padding: 10px 14px;
+    color: var(--error);
+    font-size: 0.85em;
+    margin-top: 12px;
+    text-align: center;
+  }
+
+  .footer {
+    margin-top: 20px;
+    color: rgba(255,255,255,0.3);
+    font-size: 0.75em;
+    text-align: center;
+  }
+
+  /* Mobile tweaks */
+  @media (max-width: 480px) {
+    .field-row { grid-template-columns: 1fr; }
+    .field-row.triple { grid-template-columns: 1fr 1fr; }
+    .form-body { padding: 20px 18px; }
+    .logo-text h1 { font-size: 1.6em; }
+  }
+&amp;lt;/style&amp;gt;
+&amp;lt;/head&amp;gt;
+&amp;lt;body&amp;gt;
+
+&amp;lt;div class="page-wrapper"&amp;gt;
+
+  &amp;lt;div class="header"&amp;gt;
+    &amp;lt;div class="logo-area"&amp;gt;
+      &amp;lt;div class="logo-icon"&amp;gt;⚽&amp;lt;/div&amp;gt;
+      &amp;lt;div class="logo-text"&amp;gt;
+        &amp;lt;h1&amp;gt;CarShield Soccer&amp;lt;/h1&amp;gt;
+        &amp;lt;p&amp;gt;ID Session Check-In&amp;lt;/p&amp;gt;
+      &amp;lt;/div&amp;gt;
+    &amp;lt;/div&amp;gt;
+    &amp;lt;div class="session-badge"&amp;gt;
+      Session: &amp;lt;span id="session-display"&amp;gt;Loading...&amp;lt;/span&amp;gt;
+    &amp;lt;/div&amp;gt;
+  &amp;lt;/div&amp;gt;
+
+  &amp;lt;div class="card"&amp;gt;
+
+    &amp;lt;!-- FORM VIEW --&amp;gt;
+    &amp;lt;div id="form-view"&amp;gt;
+      &amp;lt;div class="card-header"&amp;gt;
+        &amp;lt;h2&amp;gt;Player Registration&amp;lt;/h2&amp;gt;
+        &amp;lt;p&amp;gt;Fill out all fields below to check in for today's session&amp;lt;/p&amp;gt;
+      &amp;lt;/div&amp;gt;
+
+      &amp;lt;div class="form-body"&amp;gt;
+        &amp;lt;form id="checkin-form" novalidate&amp;gt;
+
+          &amp;lt;!-- Player Info --&amp;gt;
+          &amp;lt;div class="section-wrap"&amp;gt;
+            &amp;lt;div class="section-label"&amp;gt;👤 Player Information&amp;lt;/div&amp;gt;
+
+            &amp;lt;div class="field-row"&amp;gt;
+              &amp;lt;div class="field"&amp;gt;
+                &amp;lt;label&amp;gt;First Name &amp;lt;span class="req"&amp;gt;*&amp;lt;/span&amp;gt;&amp;lt;/label&amp;gt;
+                &amp;lt;input type="text" id="first_name" name="first_name" placeholder="e.g. Alex" autocomplete="given-name"&amp;gt;
+                &amp;lt;span class="field-error" id="err-first_name"&amp;gt;Required&amp;lt;/span&amp;gt;
+              &amp;lt;/div&amp;gt;
+              &amp;lt;div class="field"&amp;gt;
+                &amp;lt;label&amp;gt;Last Name &amp;lt;span class="req"&amp;gt;*&amp;lt;/span&amp;gt;&amp;lt;/label&amp;gt;
+                &amp;lt;input type="text" id="last_name" name="last_name" placeholder="e.g. Johnson" autocomplete="family-name"&amp;gt;
+                &amp;lt;span class="field-error" id="err-last_name"&amp;gt;Required&amp;lt;/span&amp;gt;
+              &amp;lt;/div&amp;gt;
+            &amp;lt;/div&amp;gt;
+
+            &amp;lt;div class="field-row"&amp;gt;
+              &amp;lt;div class="field"&amp;gt;
+                &amp;lt;label&amp;gt;Date of Birth &amp;lt;span class="req"&amp;gt;*&amp;lt;/span&amp;gt;&amp;lt;/label&amp;gt;
+                &amp;lt;input type="date" id="dob" name="dob"&amp;gt;
+                &amp;lt;span class="field-error" id="err-dob"&amp;gt;Required&amp;lt;/span&amp;gt;
+              &amp;lt;/div&amp;gt;
+              &amp;lt;div class="field"&amp;gt;
+                &amp;lt;label&amp;gt;Age Group &amp;lt;span class="req"&amp;gt;*&amp;lt;/span&amp;gt;&amp;lt;/label&amp;gt;
+                &amp;lt;div class="select-wrap"&amp;gt;
+                  &amp;lt;select id="age_group" name="age_group"&amp;gt;
+                    &amp;lt;option value=""&amp;gt;Select...&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;U7&amp;lt;/option&amp;gt;&amp;lt;option&amp;gt;U8&amp;lt;/option&amp;gt;&amp;lt;option&amp;gt;U9&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;U10&amp;lt;/option&amp;gt;&amp;lt;option&amp;gt;U11&amp;lt;/option&amp;gt;&amp;lt;option&amp;gt;U12&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;U13&amp;lt;/option&amp;gt;&amp;lt;option&amp;gt;U14&amp;lt;/option&amp;gt;&amp;lt;option&amp;gt;U15&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;U16&amp;lt;/option&amp;gt;&amp;lt;option&amp;gt;U17&amp;lt;/option&amp;gt;&amp;lt;option&amp;gt;U18&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;U19&amp;lt;/option&amp;gt;
+                  &amp;lt;/select&amp;gt;
+                &amp;lt;/div&amp;gt;
+                &amp;lt;span class="field-error" id="err-age_group"&amp;gt;Required&amp;lt;/span&amp;gt;
+              &amp;lt;/div&amp;gt;
+            &amp;lt;/div&amp;gt;
+
+            &amp;lt;div class="field-row full"&amp;gt;
+              &amp;lt;div class="field"&amp;gt;
+                &amp;lt;label&amp;gt;Session Date &amp;lt;span class="req"&amp;gt;*&amp;lt;/span&amp;gt;&amp;lt;/label&amp;gt;
+                &amp;lt;input type="date" id="session_date" name="session_date" readonly&amp;gt;
+              &amp;lt;/div&amp;gt;
+            &amp;lt;/div&amp;gt;
+          &amp;lt;/div&amp;gt;
+
+          &amp;lt;hr class="divider"&amp;gt;
+
+          &amp;lt;!-- Parent Info --&amp;gt;
+          &amp;lt;div class="section-wrap"&amp;gt;
+            &amp;lt;div class="section-label"&amp;gt;👨‍👩‍👦 Parent / Guardian Information&amp;lt;/div&amp;gt;
+
+            &amp;lt;div class="field-row"&amp;gt;
+              &amp;lt;div class="field"&amp;gt;
+                &amp;lt;label&amp;gt;Parent First Name &amp;lt;span class="req"&amp;gt;*&amp;lt;/span&amp;gt;&amp;lt;/label&amp;gt;
+                &amp;lt;input type="text" id="parent_first" name="parent_first" placeholder="e.g. Jamie" autocomplete="given-name"&amp;gt;
+                &amp;lt;span class="field-error" id="err-parent_first"&amp;gt;Required&amp;lt;/span&amp;gt;
+              &amp;lt;/div&amp;gt;
+              &amp;lt;div class="field"&amp;gt;
+                &amp;lt;label&amp;gt;Parent Last Name &amp;lt;span class="req"&amp;gt;*&amp;lt;/span&amp;gt;&amp;lt;/label&amp;gt;
+                &amp;lt;input type="text" id="parent_last" name="parent_last" placeholder="e.g. Johnson" autocomplete="family-name"&amp;gt;
+                &amp;lt;span class="field-error" id="err-parent_last"&amp;gt;Required&amp;lt;/span&amp;gt;
+              &amp;lt;/div&amp;gt;
+            &amp;lt;/div&amp;gt;
+
+            &amp;lt;div class="field-row"&amp;gt;
+              &amp;lt;div class="field"&amp;gt;
+                &amp;lt;label&amp;gt;Phone Number &amp;lt;span class="req"&amp;gt;*&amp;lt;/span&amp;gt;&amp;lt;/label&amp;gt;
+                &amp;lt;input type="tel" id="phone" name="phone" placeholder="(314) 555-0100" autocomplete="tel"&amp;gt;
+                &amp;lt;span class="field-error" id="err-phone"&amp;gt;Required&amp;lt;/span&amp;gt;
+              &amp;lt;/div&amp;gt;
+              &amp;lt;div class="field"&amp;gt;
+                &amp;lt;label&amp;gt;Email Address&amp;lt;/label&amp;gt;
+                &amp;lt;input type="email" id="email" name="email" placeholder="jamie@email.com" autocomplete="email"&amp;gt;
+              &amp;lt;/div&amp;gt;
+            &amp;lt;/div&amp;gt;
+          &amp;lt;/div&amp;gt;
+
+          &amp;lt;hr class="divider"&amp;gt;
+
+          &amp;lt;!-- How they heard --&amp;gt;
+          &amp;lt;div class="section-wrap"&amp;gt;
+            &amp;lt;div class="section-label"&amp;gt;📣 How Did You Hear About CarShield?&amp;lt;/div&amp;gt;
+            &amp;lt;div class="field-row full"&amp;gt;
+              &amp;lt;div class="field"&amp;gt;
+                &amp;lt;label&amp;gt;Source &amp;lt;span class="req"&amp;gt;*&amp;lt;/span&amp;gt;&amp;lt;/label&amp;gt;
+                &amp;lt;div class="select-wrap"&amp;gt;
+                  &amp;lt;select id="heard_from" name="heard_from"&amp;gt;
+                    &amp;lt;option value=""&amp;gt;Select one...&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;Coach / Staff Referral&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;Current CarShield Player / Family&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;Social Media (Instagram / Facebook)&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;Club Website&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;Email / Newsletter&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;Flyer / Posted Advertisement&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;Another Club or Coach&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;Word of Mouth&amp;lt;/option&amp;gt;
+                    &amp;lt;option&amp;gt;Other&amp;lt;/option&amp;gt;
+                  &amp;lt;/select&amp;gt;
+                &amp;lt;/div&amp;gt;
+                &amp;lt;span class="field-error" id="err-heard_from"&amp;gt;Required&amp;lt;/span&amp;gt;
+              &amp;lt;/div&amp;gt;
+            &amp;lt;/div&amp;gt;
+          &amp;lt;/div&amp;gt;
+
+          &amp;lt;button type="submit" class="btn-submit" id="submit-btn"&amp;gt;
+            &amp;lt;div class="spinner" id="spinner"&amp;gt;&amp;lt;/div&amp;gt;
+            &amp;lt;span id="btn-text"&amp;gt;✔ Check Me In&amp;lt;/span&amp;gt;
+          &amp;lt;/button&amp;gt;
+          &amp;lt;div class="error-banner" id="error-banner"&amp;gt;Something went wrong. Please try again or see the check-in table.&amp;lt;/div&amp;gt;
+
+        &amp;lt;/form&amp;gt;
+      &amp;lt;/div&amp;gt;
+    &amp;lt;/div&amp;gt;
+
+    &amp;lt;!-- SUCCESS VIEW --&amp;gt;
+    &amp;lt;div class="success-screen" id="success-view"&amp;gt;
+      &amp;lt;div class="success-icon"&amp;gt;✓&amp;lt;/div&amp;gt;
+      &amp;lt;h3&amp;gt;You're Checked In!&amp;lt;/h3&amp;gt;
+      &amp;lt;p&amp;gt;Welcome, &amp;lt;span class="success-name" id="success-name"&amp;gt;&amp;lt;/span&amp;gt;.&amp;lt;br&amp;gt;
+      You're registered for the &amp;lt;strong id="success-session"&amp;gt;&amp;lt;/strong&amp;gt; ID session.&amp;lt;br&amp;gt;
+      Head to the field and enjoy your tryout!&amp;lt;/p&amp;gt;
+      &amp;lt;button class="btn-another" onclick="resetForm()"&amp;gt;Check In Another Player&amp;lt;/button&amp;gt;
+    &amp;lt;/div&amp;gt;
+
+  &amp;lt;/div&amp;gt;
+
+  &amp;lt;div class="footer"&amp;gt;CarShield Soccer Club &amp;amp;nbsp;•&amp;amp;nbsp; ID Sessions &amp;amp;nbsp;•&amp;amp;nbsp; All information is confidential&amp;lt;/div&amp;gt;
+
+&amp;lt;/div&amp;gt;
+
+&amp;lt;script&amp;gt;
+  // ============================================================
+  // CONFIGURATION — UPDATE THESE VALUES
+  // ============================================================
+  const APPS_SCRIPT_URL = ' https://script.google.com/home/projects/1rwf19RsZm_U2U_RIMwgMprr7KUQ7gxP5DTIl9_wdvTpnfqHV__9B8wCc/edit ';
+  // Replace with your deployed Apps Script Web App URL
+  // e.g. 'https://script.google.com/macros/s/AKfy.../exec'
+  // ============================================================
+
+  // Read session date from URL param ?session=YYYY-MM-DD
+  // Falls back to today's date
+  function getSessionDate() {
+    const params = new URLSearchParams(window.location.search);
+    const s = params.get('session');
+    if (s &amp;amp;&amp;amp; /^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+    return new Date().toISOString().split('T')[0];
+  }
+
+  function formatDateDisplay(iso) {
+    const [y, m, d] = iso.split('-');
+    const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    return `${months[parseInt(m)-1]} ${parseInt(d)}, ${y}`;
+  }
+
+  const sessionDate = getSessionDate();
+  document.getElementById('session_date').value = sessionDate;
+  document.getElementById('session-display').textContent = formatDateDisplay(sessionDate);
+
+  // Validation
+  const required = ['first_name','last_name','dob','age_group','parent_first','parent_last','phone','heard_from'];
+
+  function validateField(id) {
+    const el = document.getElementById(id);
+    const err = document.getElementById('err-' + id);
+    if (!el || !err) return true;
+    const valid = el.value.trim() !== '';
+    el.classList.toggle('error', !valid);
+    err.classList.toggle('visible', !valid);
+    return valid;
+  }
+
+  function validateAll() {
+    return required.map(validateField).every(Boolean);
+  }
+
+  required.forEach(id =&amp;gt; {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener('blur', () =&amp;gt; validateField(id));
+  });
+
+  // Submit
+  document.getElementById('checkin-form').addEventListener('submit', async (e) =&amp;gt; {
+    e.preventDefault();
+    if (!validateAll()) return;
+
+    const btn = document.getElementById('submit-btn');
+    const spinner = document.getElementById('spinner');
+    const btnText = document.getElementById('btn-text');
+    const banner = document.getElementById('error-banner');
+
+    btn.disabled = true;
+    spinner.style.display = 'block';
+    btnText.textContent = 'Submitting...';
+    banner.style.display = 'none';
+
+    const payload = {
+      first_name:    document.getElementById('first_name').value.trim(),
+      last_name:     document.getElementById('last_name').value.trim(),
+      dob:           document.getElementById('dob').value,
+      age_group:     document.getElementById('age_group').value,
+      session_date:  sessionDate,
+      parent_first:  document.getElementById('parent_first').value.trim(),
+      parent_last:   document.getElementById('parent_last').value.trim(),
+      phone:         document.getElementById('phone').value.trim(),
+      email:         document.getElementById('email').value.trim(),
+      heard_from:    document.getElementById('heard_from').value,
+      timestamp:     new Date().toISOString()
+    };
+
+    // If no backend URL configured yet, simulate success for testing
+    if (APPS_SCRIPT_URL === 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE') {
+      console.log('DEMO MODE — would submit:', payload);
+      await new Promise(r =&amp;gt; setTimeout(r, 1200));
+      showSuccess(payload.first_name, payload.last_name);
+      return;
+    }
+
+    try {
+      const res = await fetch(APPS_SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      showSuccess(payload.first_name, payload.last_name);
+    } catch (err) {
+      console.error(err);
+      banner.style.display = 'block';
+      btn.disabled = false;
+      spinner.style.display = 'none';
+      btnText.textContent = '✔ Check Me In';
+    }
+  });
+
+  function showSuccess(first, last) {
+    document.getElementById('form-view').style.display = 'none';
+    const sv = document.getElementById('success-view');
+    sv.style.display = 'flex';
+    document.getElementById('success-name').textContent = `${first} ${last}`;
+    document.getElementById('success-session').textContent = formatDateDisplay(sessionDate);
+  }
+
+  function resetForm() {
+    document.getElementById('checkin-form').reset();
+    document.getElementById('session_date').value = sessionDate;
+    required.forEach(id =&amp;gt; {
+      const el = document.getElementById(id);
+      const err = document.getElementById('err-' + id);
+      if (el) el.classList.remove('error');
+      if (err) err.classList.remove('visible');
+    });
+    document.getElementById('submit-btn').disabled = false;
+    document.getElementById('spinner').style.display = 'none';
+    document.getElementById('btn-text').textContent = '✔ Check Me In';
+    document.getElementById('error-banner').style.display = 'none';
+    document.getElementById('success-view').style.display = 'none';
+    document.getElementById('form-view').style.display = 'block';
+  }
+&amp;lt;/script&amp;gt;
+&amp;lt;/body&amp;gt;
+&amp;lt;/html&amp;gt;
+&lt;/pre&gt;
+    
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    
+</body>
+</html>
